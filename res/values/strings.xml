@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Compass</string>
+    <string name="calibrate">Calibrate Compass</string>
+    <string name="instructions">There may be a magnetic field nearby that is interfering with the compass, please move your device as shown to help calibrate the compass.</string>
+    <string name="done">Done</string>
+    <string name="light">Keep screen on</string>
+    <string name="light_on">Screen light timeout is off.</string>
+    <string name="light_off">Screen light timeout is on.</string>
+    <string name="altitude">%1$d m</string>
+    <string name="heading">%2$s %1$s</string>
+    <string-array name="directions">
+        <item>N</item><item>NE</item><item>E</item><item>SE</item>
+        <item>S</item><item>SW</item><item>W</item><item>NW</item>
+    </string-array>
+</resources>

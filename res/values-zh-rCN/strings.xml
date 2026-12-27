@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">指南针</string>
+    <string name="calibrate">校准指南针</string>
+    <string name="instructions">附近可能存在磁场干扰，请按照图示动作校准指南针</string>
+    <string name="done">确定</string>
+    <string name="light">屏幕常亮</string>
+    <string name="light_on">你已开启了屏幕常亮</string>
+    <string name="light_off">你已关闭了屏幕常亮</string>
+    <string name="altitude">海拔 %1$d m</string>
+    <string name="heading">%1$s %2$s</string>
+    <string-array name="directions">
+        <item>北</item><item>东北</item><item>东</item><item>东南</item>
+        <item>南</item><item>西南</item><item>西</item><item>西北</item>
+    </string-array>
+</resources>

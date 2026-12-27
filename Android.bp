@@ -1,0 +1,15 @@
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "SmartiscanCompass",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    min_sdk_version: "36",
+    system_ext_specific: true,
+    libs: ["org.smartiscan.ui.stubs", "org.smartiscan.sdk.stubs"],
+    uses_libs: ["org.smartiscan.ui", "org.smartiscan.sdk"],
+}
